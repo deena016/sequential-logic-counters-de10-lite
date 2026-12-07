@@ -4,7 +4,7 @@
 //	 11/16/2026
 //=======================================================
 
-module Lab3_final(
+module SequentialLogic(
 
 	//////////// CLOCK //////////
 	input 		          		ADC_CLK_10,
